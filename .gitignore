@@ -5,3 +5,6 @@ dist/
 *.csv
 *.json
 *.zip
+
+bloodhound-ce-python.spec
+.venv
